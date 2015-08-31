@@ -8,7 +8,6 @@ You will need the following in order to run this software at least until a 1.0 r
 
 * [docker](https://www.docker.com/) >= 1.7.1
 * [docker-compose](https://docs.docker.com/compose/install/) >= 1.3
-* git - for initial integration points
 
 ## Features
 
