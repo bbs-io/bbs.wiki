@@ -49,8 +49,8 @@ BBS-io Server aims to be a full BBS Software Suite with the following features.
   * `bbs-session` - active session data
     * Will be teh default named container running Redis
 * Web
-  * `bbs` - BBS Primary API and Web Interface(s)
+  * `bbs-web` - BBS Primary API and Web Interface(s)
 * Door Runner
-  * `door-runner-dosemu` - will be configured to use dos-emu, this will likely be the most supported version.
+  * `bbs-doors-dosemu` - will be configured to use dos-emu, this will likely be the most supported version.
 * Terminal
   * `bbs-terminal` - will run the services for terminal client connections (ssh, telnet, rlogin)
