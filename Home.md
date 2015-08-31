@@ -53,8 +53,4 @@ BBS-io Server aims to be a full BBS Software Suite with the following features.
 * Door Runner
   * `door-runner-dosemu` - will be configured to use dos-emu, this will likely be the most supported version.
 * Terminal
-  * `bbs-terminal` - will run the services for actual terminal connections, this includes a transport (rlogin) interface for use with the door runners and the HTMLTerm front end.
-* IRC
-  * `bbs-irc` - Custom IRC server to integrate with `bbs-data`, `bbs-session` and shout front end (integrated with `sbbs-web`)
-* NNTP
-  * `bbs-nntp` - NNTP Server to integrate with `bbs-data` and `bbs-data-forums`
+  * `bbs-terminal` - will run the services for terminal client connections (ssh, telnet, rlogin)
