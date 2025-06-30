@@ -46,7 +46,7 @@ BBS-io Server aims to be a full BBS Software Suite with the following features.
   * `bbs-data` - data interaction interfaces
     * Will be the default named container running RethinkDB
   * `bbs-session` - active session data
-    * Will be teh default named container running Redis
+    * Will be the default named container running Redis
 * Web
   * `bbs-web` - BBS Primary API and Web Interface(s)
 * Door Runner
